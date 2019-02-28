@@ -5,4 +5,4 @@
     - [如何把写好的文章上传到 GitHub 上](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%A6%82%E4%BD%95%E6%8A%8A%E5%86%99%E5%A5%BD%E7%9A%84%E6%96%87%E7%AB%A0%E4%B8%8A%E4%BC%A0%E5%88%B0-github-%E4%B8%8A)
     - [如何发起一次审核](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%A6%82%E4%BD%95%E5%8F%91%E8%B5%B7%E4%B8%80%E6%AC%A1%E5%AE%A1%E6%A0%B8)
     - [如何讨论文章](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%A6%82%E4%BD%95%E8%AE%A8%E8%AE%BA%E6%96%87%E7%AB%A0)
-    - [如何讨论文章](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E6%96%87%E7%AB%A0%E6%9F%A5%E7%9C%8B%E6%96%87%E7%AB%A0%E5%8E%86%E5%8F%B2)
+    - [如何修改文章、查看文章历史](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E6%96%87%E7%AB%A0%E6%9F%A5%E7%9C%8B%E6%96%87%E7%AB%A0%E5%8E%86%E5%8F%B2)
