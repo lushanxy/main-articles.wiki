@@ -1,3 +1,4 @@
 - [麓山心语工作室 GitHub 使用指南](https://github.com/lushanxy/main-articles/wiki#%E9%BA%93%E5%B1%B1%E5%BF%83%E8%AF%AD%E5%B7%A5%E4%BD%9C%E5%AE%A4-github-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
   - [快速了解](https://github.com/lushanxy/main-articles/wiki/%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B)
   - [详细说明](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E)
+    - [利用项目看板查看每周推送计划](https://github.com/lushanxy/main-articles/wiki/%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E#%E5%88%A9%E7%94%A8%E9%A1%B9%E7%9B%AE%E7%9C%8B%E6%9D%BF%E6%9F%A5%E7%9C%8B%E6%AF%8F%E5%91%A8%E6%8E%A8%E9%80%81%E8%AE%A1%E5%88%92)
